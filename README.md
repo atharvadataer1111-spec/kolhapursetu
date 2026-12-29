@@ -5,6 +5,17 @@ website: nothing is sent to KMC, to any representative, or by SMS.
 
 Modules: Complaints, Funds Transparency, Idea Bank, Community – Jan Awaaz, and the citizen Dashboard.
 
+## Get the code
+
+Repository: [kolhapursetu](https://github.com/atharvadataer1111-spec/kolhapursetu)
+
+```powershell
+git clone https://github.com/atharvadataer1111-spec/kolhapursetu.git
+```
+
+Not in the repository, by design: `backend/.env`, `.local/` (database and backups), uploaded photos,
+installed packages and builds. The setup steps below create them.
+
 ## Start
 
 ```powershell
