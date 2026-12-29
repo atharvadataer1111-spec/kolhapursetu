@@ -1,0 +1,852 @@
+{
+  "$comment": "Single source of truth for KMC representatives, read by the frontend (src/data/representatives.ts) and the backend (python -m app.cli sync-reference-data). Generated from the official KMC website; see source. Marathi names as published; English names are Kolhapur Setu transliterations.",
+  "source": {
+    "lastVerified": "2026-12-26",
+    "siteUrl": "https://web.kolhapurcorporation.gov.in/",
+    "pages": {
+      "wardMembers": "https://web.kolhapurcorporation.gov.in/nagarsevakList",
+      "officeBearers": "https://web.kolhapurcorporation.gov.in/sabhapati",
+      "commissioners": "https://web.kolhapurcorporation.gov.in/commissioners"
+    }
+  },
+  "wardMembers": [
+    {
+      "id": "w01-a",
+      "ward": 1,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "सुभाष राजाराम बुचडे",
+      "nameEn": "Subhash Rajaram Buchade",
+      "photo": "/assets/images/representatives/ward-01-a.webp",
+      "photoSource": "viewFile/117/50"
+    },
+    {
+      "id": "w01-b",
+      "ward": 1,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "पुष्पा निलेश नरुटे",
+      "nameEn": "Pushpa Nilesh Narute",
+      "photo": "/assets/images/representatives/ward-01-b.webp",
+      "photoSource": "viewFile/118/50"
+    },
+    {
+      "id": "w01-c",
+      "ward": 1,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "रूपाली अजित पोवार",
+      "nameEn": "Rupali Ajit Powar",
+      "photo": "/assets/images/representatives/ward-01-c.webp",
+      "photoSource": "viewFile/119/50"
+    },
+    {
+      "id": "w01-d",
+      "ward": 1,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "सचिन हरिश चौगले",
+      "nameEn": "Sachin Harish Chougale",
+      "photo": "/assets/images/representatives/ward-01-d.webp",
+      "photoSource": "viewFile/120/50"
+    },
+    {
+      "id": "w02-a",
+      "ward": 2,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "वैभव दिलीप माने",
+      "nameEn": "Vaibhav Dilip Mane",
+      "photo": "/assets/images/representatives/ward-02-a.webp",
+      "photoSource": "viewFile/121/50"
+    },
+    {
+      "id": "w02-b",
+      "ward": 2,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "अर्चना उमेश पागर",
+      "nameEn": "Archana Umesh Pagar",
+      "photo": "/assets/images/representatives/ward-02-b.webp",
+      "photoSource": "viewFile/122/50"
+    },
+    {
+      "id": "w02-c",
+      "ward": 2,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "प्राजक्ता अभिषेक जाधव",
+      "nameEn": "Prajakta Abhishek Jadhav",
+      "photo": "/assets/images/representatives/ward-02-c.webp",
+      "photoSource": "viewFile/123/50"
+    },
+    {
+      "id": "w02-d",
+      "ward": 2,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "स्वरूप सुनील कदम",
+      "nameEn": "Swaroop Sunil Kadam",
+      "photo": "/assets/images/representatives/ward-02-d.webp",
+      "photoSource": "viewFile/124/50"
+    },
+    {
+      "id": "w03-a",
+      "ward": 3,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "प्रमोद भगवान देसाई",
+      "nameEn": "Pramod Bhagwan Desai",
+      "photo": "/assets/images/representatives/ward-03-a.webp",
+      "photoSource": "viewFile/125/50"
+    },
+    {
+      "id": "w03-b",
+      "ward": 3,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "वंदना विश्वजीत मोहिते",
+      "nameEn": "Vandana Vishwajeet Mohite",
+      "photo": "/assets/images/representatives/ward-03-b.webp",
+      "photoSource": "viewFile/126/50"
+    },
+    {
+      "id": "w03-c",
+      "ward": 3,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "राजनंदा महेश महाडीक",
+      "nameEn": "Rajnanda Mahesh Mahadik",
+      "photo": "/assets/images/representatives/ward-03-c.webp",
+      "photoSource": "viewFile/127/50"
+    },
+    {
+      "id": "w03-d",
+      "ward": 3,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "विजेंद्र विश्वास माने",
+      "nameEn": "Vijendra Vishwas Mane",
+      "photo": "/assets/images/representatives/ward-03-d.webp",
+      "photoSource": "viewFile/128/50"
+    },
+    {
+      "id": "w04-a",
+      "ward": 4,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "स्वाती सचिन कांबळे",
+      "nameEn": "Swati Sachin Kamble",
+      "photo": "/assets/images/representatives/ward-04-a.webp",
+      "photoSource": "viewFile/129/50"
+    },
+    {
+      "id": "w04-b",
+      "ward": 4,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "विशाल शिवाजी चव्हाण",
+      "nameEn": "Vishal Shivaji Chavan",
+      "photo": "/assets/images/representatives/ward-04-b.webp",
+      "photoSource": "viewFile/130/50"
+    },
+    {
+      "id": "w04-c",
+      "ward": 4,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "दिपाली राजेश घाटगे",
+      "nameEn": "Dipali Rajesh Ghatge",
+      "photo": "/assets/images/representatives/ward-04-c.webp",
+      "photoSource": "viewFile/131/50"
+    },
+    {
+      "id": "w04-d",
+      "ward": 4,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "राजेश भरत लाटकर",
+      "nameEn": "Rajesh Bharat Latkar",
+      "photo": "/assets/images/representatives/ward-04-d.webp",
+      "photoSource": "viewFile/85/50"
+    },
+    {
+      "id": "w05-a",
+      "ward": 5,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "विनायक कृष्णराव कारंडे",
+      "nameEn": "Vinayak Krishnarao Karande",
+      "photo": "/assets/images/representatives/ward-05-a.webp",
+      "photoSource": "viewFile/132/50"
+    },
+    {
+      "id": "w05-b",
+      "ward": 5,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "स्वाती सागर यवलुजे",
+      "nameEn": "Swati Sagar Yavaluje",
+      "photo": "/assets/images/representatives/ward-05-b.webp",
+      "photoSource": "viewFile/197/50"
+    },
+    {
+      "id": "w05-c",
+      "ward": 5,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "पल्लवी निलेश देसाई",
+      "nameEn": "Pallavi Nilesh Desai",
+      "photo": "/assets/images/representatives/ward-05-c.webp",
+      "photoSource": "viewFile/135/50"
+    },
+    {
+      "id": "w05-d",
+      "ward": 5,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "अर्जुन आनंदराव माने",
+      "nameEn": "Arjun Anandrao Mane",
+      "photo": "/assets/images/representatives/ward-05-d.webp",
+      "photoSource": "viewFile/133/50"
+    },
+    {
+      "id": "w06-a",
+      "ward": 6,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "शिला अशोक सोनुले",
+      "nameEn": "Shila Ashok Sonule",
+      "photo": "/assets/images/representatives/ward-06-a.webp",
+      "photoSource": "viewFile/134/50"
+    },
+    {
+      "id": "w06-b",
+      "ward": 6,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "माधवी प्रकाश गवंडी",
+      "nameEn": "Madhavi Prakash Gavandi",
+      "photo": "/assets/images/representatives/ward-06-b.webp",
+      "photoSource": "viewFile/194/50"
+    },
+    {
+      "id": "w06-c",
+      "ward": 6,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "दिपा दिपक काटकर",
+      "nameEn": "Dipa Dipak Katkar",
+      "photo": "/assets/images/representatives/ward-06-c.webp",
+      "photoSource": "viewFile/136/50"
+    },
+    {
+      "id": "w06-d",
+      "ward": 6,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "प्रतापसिंह दत्ताजीराव जाधव",
+      "nameEn": "Pratapsinh Dattajirao Jadhav",
+      "photo": "/assets/images/representatives/ward-06-d.webp",
+      "photoSource": "viewFile/137/50"
+    },
+    {
+      "id": "w07-a",
+      "ward": 7,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "विशाल किरण शिराळे",
+      "nameEn": "Vishal Kiran Shirale",
+      "photo": "/assets/images/representatives/ward-07-a.webp",
+      "photoSource": "viewFile/138/50"
+    },
+    {
+      "id": "w07-b",
+      "ward": 7,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "दिपा अजित ठाणेकर",
+      "nameEn": "Dipa Ajit Thanekar",
+      "photo": "/assets/images/representatives/ward-07-b.webp",
+      "photoSource": "viewFile/139/50"
+    },
+    {
+      "id": "w07-c",
+      "ward": 7,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "मंगल महादेव साळोखे",
+      "nameEn": "Mangal Mahadev Salokhe",
+      "photo": "/assets/images/representatives/ward-07-c.webp",
+      "photoSource": "viewFile/140/50"
+    },
+    {
+      "id": "w07-d",
+      "ward": 7,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "ऋतुराज राजेश क्षीरसागर",
+      "nameEn": "Ruturaj Rajesh Kshirsagar",
+      "photo": "/assets/images/representatives/ward-07-d.webp",
+      "photoSource": "viewFile/141/50"
+    },
+    {
+      "id": "w08-a",
+      "ward": 8,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "अनुराधा सचिन खेडकर",
+      "nameEn": "Anuradha Sachin Khedkar",
+      "photo": "/assets/images/representatives/ward-08-a.webp",
+      "photoSource": "viewFile/142/50"
+    },
+    {
+      "id": "w08-b",
+      "ward": 8,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "ऋग्वेदा राहुल माने",
+      "nameEn": "Rugveda Rahul Mane",
+      "photo": "/assets/images/representatives/ward-08-b.webp",
+      "photoSource": "viewFile/143/50"
+    },
+    {
+      "id": "w08-c",
+      "ward": 8,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "प्रशांत उर्फ भैय्या महादेव खेडकर",
+      "nameEn": "Prashant alias Bhaiyya Mahadev Khedkar",
+      "photo": "/assets/images/representatives/ward-08-c.webp",
+      "photoSource": "viewFile/144/50"
+    },
+    {
+      "id": "w08-d",
+      "ward": 8,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "इंद्रजीत पंडितराव बोंद्रे",
+      "nameEn": "Indrajeet Panditrao Bondre",
+      "photo": "/assets/images/representatives/ward-08-d.webp",
+      "photoSource": "viewFile/145/50"
+    },
+    {
+      "id": "w09-a",
+      "ward": 9,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "विजयसिंह वसंतराव देसाई",
+      "nameEn": "Vijaysinh Vasantrao Desai",
+      "photo": "/assets/images/representatives/ward-09-a.webp",
+      "photoSource": "viewFile/146/50"
+    },
+    {
+      "id": "w09-b",
+      "ward": 9,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "माधवी मानसिंग पाटील",
+      "nameEn": "Madhavi Mansing Patil",
+      "photo": "/assets/images/representatives/ward-09-b.webp",
+      "photoSource": "viewFile/147/50"
+    },
+    {
+      "id": "w09-c",
+      "ward": 9,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "संगीता संजय सावंत",
+      "nameEn": "Sangita Sanjay Sawant",
+      "photo": "/assets/images/representatives/ward-09-c.webp",
+      "photoSource": "viewFile/148/50"
+    },
+    {
+      "id": "w09-d",
+      "ward": 9,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "शारंगधर वसंतराव देशमुख",
+      "nameEn": "Sharangdhar Vasantrao Deshmukh",
+      "photo": "/assets/images/representatives/ward-09-d.webp",
+      "photoSource": "viewFile/84/50"
+    },
+    {
+      "id": "w10-a",
+      "ward": 10,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "अजय पांडुरंग इंगवले",
+      "nameEn": "Ajay Pandurang Ingavale",
+      "photo": "/assets/images/representatives/ward-10-a.webp",
+      "photoSource": "viewFile/150/50"
+    },
+    {
+      "id": "w10-b",
+      "ward": 10,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "अर्चना उत्तम कोराणे",
+      "nameEn": "Archana Uttam Korane",
+      "photo": "/assets/images/representatives/ward-10-b.webp",
+      "photoSource": "viewFile/151/50"
+    },
+    {
+      "id": "w10-c",
+      "ward": 10,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "पूर्वा सागर राणे",
+      "nameEn": "Purva Sagar Rane",
+      "photo": "/assets/images/representatives/ward-10-c.webp",
+      "photoSource": "viewFile/152/50"
+    },
+    {
+      "id": "w10-d",
+      "ward": 10,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "अक्षय विक्रम जरग",
+      "nameEn": "Akshay Vikram Jarg",
+      "photo": "/assets/images/representatives/ward-10-d.webp",
+      "photoSource": "viewFile/153/50"
+    },
+    {
+      "id": "w11-a",
+      "ward": 11,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "नीलांबरी गिरीश साळोखे",
+      "nameEn": "Nilambari Girish Salokhe",
+      "photo": "/assets/images/representatives/ward-11-a.webp",
+      "photoSource": "viewFile/154/50"
+    },
+    {
+      "id": "w11-b",
+      "ward": 11,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "जयश्री सचिन चव्हाण",
+      "nameEn": "Jayashree Sachin Chavan",
+      "photo": "/assets/images/representatives/ward-11-b.webp",
+      "photoSource": "viewFile/155/50"
+    },
+    {
+      "id": "w11-c",
+      "ward": 11,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "सत्यजित चंद्रकांत जाधव",
+      "nameEn": "Satyajit Chandrakant Jadhav",
+      "photo": "/assets/images/representatives/ward-11-c.webp",
+      "photoSource": "viewFile/156/50"
+    },
+    {
+      "id": "w11-d",
+      "ward": 11,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "माधुरी किरण नकाते",
+      "nameEn": "Madhuri Kiran Nakate",
+      "photo": "/assets/images/representatives/ward-11-d.webp",
+      "photoSource": "viewFile/157/50"
+    },
+    {
+      "id": "w12-a",
+      "ward": 12,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "अश्किन गणी आजरेकर",
+      "nameEn": "Ashkin Gani Ajrekar",
+      "photo": "/assets/images/representatives/ward-12-a.webp",
+      "photoSource": "viewFile/158/50"
+    },
+    {
+      "id": "w12-b",
+      "ward": 12,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "स्वालिया (आझिम) साहिल बागवान",
+      "nameEn": "Swaliya (Azim) Sahil Bagwan",
+      "photo": "/assets/images/representatives/ward-12-b.webp",
+      "photoSource": "viewFile/159/50"
+    },
+    {
+      "id": "w12-c",
+      "ward": 12,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "अनुराधा अभिमन्यु मुळीक",
+      "nameEn": "Anuradha Abhimanyu Mulik",
+      "photo": "/assets/images/representatives/ward-12-c.webp",
+      "photoSource": "viewFile/160/50"
+    },
+    {
+      "id": "w12-d",
+      "ward": 12,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "आदिल बाबू फरास",
+      "nameEn": "Adil Babu Faras",
+      "photo": "/assets/images/representatives/ward-12-d.webp",
+      "photoSource": "viewFile/161/50"
+    },
+    {
+      "id": "w13-a",
+      "ward": 13,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "माधुरी शशिकांत व्हटकर",
+      "nameEn": "Madhuri Shashikant Vhatkar",
+      "photo": "/assets/images/representatives/ward-13-a.webp",
+      "photoSource": "viewFile/162/50"
+    },
+    {
+      "id": "w13-b",
+      "ward": 13,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "रेखा रामचंद्र उगवे",
+      "nameEn": "Rekha Ramchandra Ugave",
+      "photo": "/assets/images/representatives/ward-13-b.webp",
+      "photoSource": "viewFile/163/50"
+    },
+    {
+      "id": "w13-c",
+      "ward": 13,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "प्रवीण हरीदास सोनवणे",
+      "nameEn": "Pravin Haridas Sonawane",
+      "photo": "/assets/images/representatives/ward-13-c.webp",
+      "photoSource": "viewFile/164/50"
+    },
+    {
+      "id": "w13-d",
+      "ward": 13,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "नियाज अशीफ खान",
+      "nameEn": "Niyaz Ashif Khan",
+      "photo": "/assets/images/representatives/ward-13-d.webp",
+      "photoSource": "viewFile/165/50"
+    },
+    {
+      "id": "w14-a",
+      "ward": 14,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "दिलशाद अब्दुलसत्तार मुल्ला",
+      "nameEn": "Dilshad Abdulsattar Mulla",
+      "photo": "/assets/images/representatives/ward-14-a.webp",
+      "photoSource": "viewFile/166/50"
+    },
+    {
+      "id": "w14-b",
+      "ward": 14,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "नीलिमा शैलेश पाटील",
+      "nameEn": "Nilima Shailesh Patil",
+      "photo": "/assets/images/representatives/ward-14-b.webp",
+      "photoSource": "viewFile/167/50"
+    },
+    {
+      "id": "w14-c",
+      "ward": 14,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "अमर प्रणव समर्थ",
+      "nameEn": "Amar Pranav Samarth",
+      "photo": "/assets/images/representatives/ward-14-c.webp",
+      "photoSource": "viewFile/168/50"
+    },
+    {
+      "id": "w14-d",
+      "ward": 14,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "विनय विलासराव फाळके",
+      "nameEn": "Vinay Vilasrao Phalke",
+      "photo": "/assets/images/representatives/ward-14-d.webp",
+      "photoSource": "viewFile/169/50"
+    },
+    {
+      "id": "w15-a",
+      "ward": 15,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "रोहित शिवाजीराव कवाळे",
+      "nameEn": "Rohit Shivajirao Kawale",
+      "photo": "/assets/images/representatives/ward-15-a.webp",
+      "photoSource": "viewFile/170/50"
+    },
+    {
+      "id": "w15-b",
+      "ward": 15,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "प्रतिज्ञा महेश उत्तुरे",
+      "nameEn": "Pratidnya Mahesh Utture",
+      "photo": "/assets/images/representatives/ward-15-b.webp",
+      "photoSource": "viewFile/171/50"
+    },
+    {
+      "id": "w15-c",
+      "ward": 15,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "सृष्टी करण जाधव",
+      "nameEn": "Srushti Karan Jadhav",
+      "photo": "/assets/images/representatives/ward-15-c.webp",
+      "photoSource": "viewFile/172/50"
+    },
+    {
+      "id": "w15-d",
+      "ward": 15,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "संजय वसंतराव मोहिते",
+      "nameEn": "Sanjay Vasantrao Mohite",
+      "photo": "/assets/images/representatives/ward-15-d.webp",
+      "photoSource": "viewFile/173/50"
+    },
+    {
+      "id": "w16-a",
+      "ward": 16,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "उमेश देवाप्पा पोवार",
+      "nameEn": "Umesh Devappa Powar",
+      "photo": "/assets/images/representatives/ward-16-a.webp",
+      "photoSource": "viewFile/174/50"
+    },
+    {
+      "id": "w16-b",
+      "ward": 16,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "धनश्री महेश कोरवी",
+      "nameEn": "Dhanashree Mahesh Korvi",
+      "photo": "/assets/images/representatives/ward-16-b.webp",
+      "photoSource": "viewFile/175/50"
+    },
+    {
+      "id": "w16-c",
+      "ward": 16,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "पूजा सतीश पोवार",
+      "nameEn": "Pooja Satish Powar",
+      "photo": "/assets/images/representatives/ward-16-c.webp",
+      "photoSource": "viewFile/176/50"
+    },
+    {
+      "id": "w16-d",
+      "ward": 16,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "मुरलीधर पांडुरंग जाधव",
+      "nameEn": "Muralidhar Pandurang Jadhav",
+      "photo": "/assets/images/representatives/ward-16-d.webp",
+      "photoSource": "viewFile/177/50"
+    },
+    {
+      "id": "w17-a",
+      "ward": 17,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "अर्चना संदीप बिरांजे",
+      "nameEn": "Archana Sandeep Biranje",
+      "photo": "/assets/images/representatives/ward-17-a.webp",
+      "photoSource": "viewFile/178/50"
+    },
+    {
+      "id": "w17-b",
+      "ward": 17,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "सचिन मारुती शेंडे",
+      "nameEn": "Sachin Maruti Shende",
+      "photo": "/assets/images/representatives/ward-17-b.webp",
+      "photoSource": "viewFile/179/50"
+    },
+    {
+      "id": "w17-c",
+      "ward": 17,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "शुभांगी शशिकांत पाटील",
+      "nameEn": "Shubhangi Shashikant Patil",
+      "photo": "/assets/images/representatives/ward-17-c.webp",
+      "photoSource": "viewFile/180/50"
+    },
+    {
+      "id": "w17-d",
+      "ward": 17,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "प्रविण लक्ष्मणराव केसरकर",
+      "nameEn": "Pravin Laxmanrao Kesarkar",
+      "photo": "/assets/images/representatives/ward-17-d.webp",
+      "photoSource": "viewFile/181/50"
+    },
+    {
+      "id": "w18-a",
+      "ward": 18,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "अरुणा विशाल गवळी",
+      "nameEn": "Aruna Vishal Gawali",
+      "photo": "/assets/images/representatives/ward-18-a.webp",
+      "photoSource": "viewFile/182/50"
+    },
+    {
+      "id": "w18-b",
+      "ward": 18,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "कौसर इस्माईल बागवान",
+      "nameEn": "Kausar Ismail Bagwan",
+      "photo": "/assets/images/representatives/ward-18-b.webp",
+      "photoSource": "viewFile/183/50"
+    },
+    {
+      "id": "w18-c",
+      "ward": 18,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "रुपाराणी संग्रामसिंह निकम",
+      "nameEn": "Ruparani Sangramsinh Nikam",
+      "photo": "/assets/images/representatives/ward-18-c.webp",
+      "photoSource": "viewFile/116/50"
+    },
+    {
+      "id": "w18-d",
+      "ward": 18,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "बबन उर्फ अभिजीत अप्पासाहेब मोकाशी",
+      "nameEn": "Baban alias Abhijeet Appasaheb Mokashi",
+      "photo": "/assets/images/representatives/ward-18-d.webp",
+      "photoSource": "viewFile/184/50"
+    },
+    {
+      "id": "w19-a",
+      "ward": 19,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "दुर्वास परशुराम कदम",
+      "nameEn": "Durvas Parshuram Kadam",
+      "photo": "/assets/images/representatives/ward-19-a.webp",
+      "photoSource": "viewFile/185/50"
+    },
+    {
+      "id": "w19-b",
+      "ward": 19,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "मानसी सतीश लोळगे",
+      "nameEn": "Mansi Satish Lolage",
+      "photo": "/assets/images/representatives/ward-19-b.webp",
+      "photoSource": "viewFile/186/50"
+    },
+    {
+      "id": "w19-c",
+      "ward": 19,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "डॉ. सुषमा संतोष जरग",
+      "nameEn": "Dr. Sushma Santosh Jarg",
+      "photo": "/assets/images/representatives/ward-19-c.webp",
+      "photoSource": "viewFile/187/50"
+    },
+    {
+      "id": "w19-d",
+      "ward": 19,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "विजयसिंह पांडुरंग खाडे-पाटील",
+      "nameEn": "Vijaysinh Pandurang Khade-Patil",
+      "photo": "/assets/images/representatives/ward-19-d.webp",
+      "photoSource": "viewFile/188/50"
+    },
+    {
+      "id": "w20-a",
+      "ward": 20,
+      "seat": "A",
+      "seatMr": "अ",
+      "nameMr": "जयश्री धनाजी कांबळे",
+      "nameEn": "Jayashree Dhanaji Kamble",
+      "photo": "/assets/images/representatives/ward-20-a.webp",
+      "photoSource": "viewFile/189/50"
+    },
+    {
+      "id": "w20-b",
+      "ward": 20,
+      "seat": "B",
+      "seatMr": "ब",
+      "nameMr": "सुरेखा सुनील ओटवकर",
+      "nameEn": "Surekha Sunil Otavkar",
+      "photo": "/assets/images/representatives/ward-20-b.webp",
+      "photoSource": "viewFile/190/50"
+    },
+    {
+      "id": "w20-c",
+      "ward": 20,
+      "seat": "C",
+      "seatMr": "क",
+      "nameMr": "वैभव अविनाश कुंभार",
+      "nameEn": "Vaibhav Avinash Kumbhar",
+      "photo": "/assets/images/representatives/ward-20-c.webp",
+      "photoSource": "viewFile/191/50"
+    },
+    {
+      "id": "w20-d",
+      "ward": 20,
+      "seat": "D",
+      "seatMr": "ड",
+      "nameMr": "नेहा अभय तेंडुलकर",
+      "nameEn": "Neha Abhay Tendulkar",
+      "photo": "/assets/images/representatives/ward-20-d.webp",
+      "photoSource": "viewFile/192/50"
+    },
+    {
+      "id": "w20-e",
+      "ward": 20,
+      "seat": "E",
+      "seatMr": "इ",
+      "nameMr": "अभिजीत शामराव खतकर",
+      "nameEn": "Abhijeet Shamrao Khatkar",
+      "photo": "/assets/images/representatives/ward-20-e.webp",
+      "photoSource": "viewFile/193/50"
+    }
+  ],
+  "leadership": [
+    {
+      "id": "mayor",
+      "role": "mayor",
+      "nameEn": "Mrs. Ruparani Sangramsinh Nikam",
+      "nameMr": "सौ. रुपाराणी संग्रामसिंह निकम",
+      "photo": "/assets/images/representatives/mayor.webp",
+      "photoSource": "img/Politician/MayorRuparani.png",
+      "wardMemberId": "w18-c"
+    },
+    {
+      "id": "deputyMayor",
+      "role": "deputyMayor",
+      "nameEn": "Mr. Akshay Vikram Jarg",
+      "nameMr": "मा. अक्षय विक्रम जरग",
+      "photo": "/assets/images/representatives/ward-10-d.webp",
+      "photoSource": "viewFile/153/50",
+      "wardMemberId": "w10-d"
+    },
+    {
+      "id": "commissioner",
+      "role": "commissioner",
+      "nameEn": "Dr. Rajendra Bharud (IAS)",
+      "nameMr": "डॉ. राजेंद्र भारूड (भा.प्र.से.)",
+      "photo": "/assets/images/representatives/commissioner.webp",
+      "photoSource": "img/Politician/HAKMC.png"
+    }
+  ]
+}

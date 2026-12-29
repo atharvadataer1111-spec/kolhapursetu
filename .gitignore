@@ -1,0 +1,18 @@
+# Local PostgreSQL binaries, data directory and superuser password
+.local/
+
+# Backend
+backend/.venv/
+backend/.env
+backend/storage/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend / mobile
+node_modules/
+frontend/dist/
+mobile/android/build/
+mobile/android/app/build/
+mobile/.expo/
+*.apk
